@@ -442,7 +442,7 @@ The project includes a walkthrough covering the main application flows:
 
 
 
-\[View the complete annotated application demo](screenshots/personal-progress-tracker-demo.pdf)
+\C:\Users\j.selvamurthy\personal-progress-tracker\screenshots\personal-progress-tracker-demo.pdf
 
 
 
