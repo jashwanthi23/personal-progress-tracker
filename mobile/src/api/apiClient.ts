@@ -1,6 +1,6 @@
 import { auth } from "../config/firebase";
 
-const API_BASE_URL = "http://192.168.29.220:3000";
+const API_BASE_URL = "https://personal-progress-tracker-api.onrender.com";
 
 const getAuthToken = async () => {
   const user = auth.currentUser;
