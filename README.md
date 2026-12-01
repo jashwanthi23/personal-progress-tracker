@@ -4,8 +4,9 @@ A full-stack cross-platform mobile application for creating personal tasks, trac
 
 This project was built as a personal portfolio project to demonstrate practical knowledge of mobile application development, backend development, REST API integration, database management, Firebase authentication, Git, GitHub, and cloud deployment.
 
-Live Demo
-Open Personal Progress Tracker
+Live Application
+[Open Personal Progress Tracker](https://jash2323-mobile.expo.app)
+
 ## Features
 
 - User registration using Firebase Authentication
